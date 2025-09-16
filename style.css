@@ -1,0 +1,99 @@
+/* Estilos padrão  */
+body {
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+ 
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+ 
+.quadrado {
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+ 
+/* Estilos para imagens */
+.quadrado-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+ 
+/* Estilos para texto  */
+.quadrado-texto {
+    color: #fff;
+    font-size: 1.5em;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+ 
+/* Cores padrão  */
+.quadrado-1 { background-color: transparent; }
+.quadrado-2 { background-color: #ff5733; }
+.quadrado-3 { background-color: transparent; }
+.quadrado-4 { background-color: #ffbd33; }
+.quadrado-5 { background-color: #33ffbd; }
+.quadrado-6 { background-color: #bd33ff; }
+ 
+ 
+/* Media Query para telas médias  */
+@media (min-width: 481px) {
+    .container {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+ 
+    .quadrado-2 { background-color: #00bcd4; }
+    .quadrado-texto {
+        font-size: 2em;
+        color: #000;
+    }
+ 
+    
+    .quadrado-1 .quadrado-img { content: url('img/feliz.jpg'); }
+    .quadrado-3 .quadrado-img { content: url('img/triste-2.png'); }
+ 
+    
+    .quadrado-4 { background-color: #e91e63; }
+    .quadrado-5 { background-color: #4caf50; }
+    .quadrado-6 { background-color: #ffeb3b; }
+}
+ 
+
+@media (min-width: 769px) {
+    .container {
+        flex-direction: row;
+    }
+ 
+    .quadrado-2 { background-color: #2196f3; }
+    .quadrado-texto {
+        font-size: 2.5em;
+        color: #fff;
+    }
+ 
+    /* Novas imagens para telas grandes */
+    .quadrado-1 .quadrado-img { content: url('img/felizz.jpg'); }
+    .quadrado-3 .quadrado-img { content: url('img/triste-2.png'); }
+ 
+    /* Cores dos quadrados coloridos para telas grandes */
+    .quadrado-4 { background-color: #f44336; }
+    .quadrado-5 { background-color: #ffc107; }
+    .quadrado-6 { background-color: #009688; }
+}
